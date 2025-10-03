@@ -1,0 +1,12 @@
+When someone looks for a bridging loan, it is not enough to see only the interest rate. There are many other costs also. These can be arrangement fees, exit fees, legal costs, and also valuation charges. It is important to ask the lender for full cost details. This helps to see the real cost. It is more useful when choosing [fast bridging finance](https://raisethebridge.co.uk/fast-bridging-finance/), where decisions must happen quickly but still carefully.
+
+Lender’s past experience is also a good point. It is better to ask if they have funded similar projects. When the loan is for an unfinished building or needs speed, the lender must know how to manage these situations. If they have done similar work before, it is a good sign. It can make the process smoother and faster.
+
+The lender will also want to know how the borrower will repay. This is the exit strategy. The borrower must ask if the lender agrees with their plan. This could be selling the property, or refinancing it later. Some lenders need a clear exit plan before approving the loan. Asking this question helps to avoid problems at the end of the loan.
+
+It is wise to ask what happens if problems come during the project. For example, if planning takes longer, or builders delay work. Some lenders are flexible, and some are strict. Asking about this helps the borrower to understand how much support they can expect if something changes in the project.
+There is also a need to ask about reporting. Some lenders ask for regular updates on project progress. This can be site visits or monthly reports. Knowing how often this is required helps in planning. It also keeps the lender happy and avoids conflict.
+
+Another useful question is about communication. Who will be the main contact person? How quickly will they respond? If the lender has one manager for the case, it makes things easier. Asking about this helps the borrower know who to talk to and how fast they can expect help.
+
+All these questions are important before accepting a loan. If it is fast bridging finance or [part complete bridging finance](https://raisethebridge.co.uk/property-development-finance/), it is always better to check all terms first. This avoids stress later. The right questions help the borrower choose the correct lender for their project. It also makes the funding smooth, without delays or hidden problems. Asking the right things at the beginning is a smart way to protect the project and the finances.
